@@ -1,5 +1,8 @@
 # ICU Antibiotic Overuse Detection (MIMIC-IV)
 
+members : ANU GOPAL V 253215
+          ABHI P VIJAY 253225
+
 An exploratory, reproducible analysis of ICU antibiotic prescribing patterns using MIMIC-IV v3.1. The project builds antibiotic courses, applies three rule-based indicators, trains a Day-1 logistic-regression model for the Rule 2 label, and presents aggregate results in a Streamlit dashboard.
 
 > **Interpretation:** These rules identify documentation and timing patterns; they do not establish that an antibiotic was clinically unnecessary. Prescription records represent orders, not administrations. This project is for research and education, not clinical decision-making.
