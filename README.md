@@ -8,7 +8,9 @@ An exploratory, reproducible analysis of ICU antibiotic prescribing patterns usi
 
 The repository contains a Streamlit app at [`dashboard/app.py`](dashboard/app.py). It reads the aggregate-only file [`outputs/dashboard_summary.json`](outputs/dashboard_summary.json), and does not load or display patient-level data.
 
-**Dashboard screenshots:** No dashboard screenshots are currently included in the repository. **Live deployment:** No public dashboard URL is configured in the repository. To add a screenshot, capture the running dashboard and commit an image such as `docs/images/dashboard-overview.png`, then embed it here:
+**Live dashboard:** [Open the Streamlit Community Cloud app](https://antibiotic-overuse-icu-mimic4-hhf8lbcnku6fvl3bj3uuux.streamlit.app/). The deployment is connected to `anugopalv/antibiotic-overuse-icu-mimic4` on the `main` branch, using `dashboard/app.py`.
+
+**Dashboard screenshots:** No screenshots are currently included in the repository. To add one, capture the running dashboard and commit an image such as `docs/images/dashboard-overview.png`, then embed it here:
 
 ```markdown
 ![Dashboard overview](docs/images/dashboard-overview.png)
@@ -122,4 +124,6 @@ Intermediate patient-level tables and fitted model files are written beneath `da
 ## License and citation
 
 No license or dataset citation instructions are currently specified in this repository. Before redistributing or publishing derived materials, add the appropriate project license and cite MIMIC-IV according to its official guidance.
+
+
 
